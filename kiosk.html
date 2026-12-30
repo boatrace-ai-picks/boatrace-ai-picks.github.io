@@ -1556,7 +1556,7 @@ let DAY = [{"v":"丸亀","vc":"15","rno":8,"close":"18:28","grade":"釜揚げ8",
 //     cov + 下駄を抜いた差分になっており、上書きすると演出の pt が消える
 //     （applyData は DAY を丸ごと差し替えるだけでここは再実行しないが、念のため）
 for (const r of DAY) if (typeof r.cov === "number" && !r.live) r.score = r.cov;
-let GENERATED_AT = "2026-12-31 05:37 JST";
+let GENERATED_AT = "2026-12-31 07:48 JST";
 const HI_THRESHOLD = 0.62;   // 朝アラートの閾値（表示には使わない。参照用）
 const MODE = "live";
 // データ再取得の間隔。engine は取得できたそばから data.json を更新する（1巡の完了を
